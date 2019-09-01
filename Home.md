@@ -3,7 +3,7 @@ Welcome to the pidkiln wiki!
 Currently most of the "documentation" is the README.md file.
 
 ## LCD usage
-LCD menu has few main screens:
+LCD menu has few main screens:![LCD menu sample](https://raw.githubusercontent.com/Saur0o0n/pidkiln/master/Documentation/LCD_sample01.jpg)
 * main screen view - where you can see running program, it's parameters and progress
   * screen 1 - basic informations on program and current status + program start
   * screen 2
