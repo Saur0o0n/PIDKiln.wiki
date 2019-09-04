@@ -3,7 +3,7 @@ Welcome to the pidkiln wiki!
 Currently most of the "documentation" is the README.md file.
 
 ## LCD usage
-LCD menu has few main screens:![LCD menu sample](https://raw.githubusercontent.com/Saur0o0n/pidkiln/master/Documentation/LCD_sample01.jpg)
+LCD menu has few main screens:![LCD menu sample](https://raw.githubusercontent.com/Saur0o0n/pidkiln/master/Documentation/images/LCD_sample01.jpg)
 * main screen view - where you can see running program, it's parameters and progress
   * screen 1 - basic informations on program and current status + program start
   * screen 2
@@ -18,6 +18,14 @@ LCD menu has few main screens:![LCD menu sample](https://raw.githubusercontent.c
   * about - where to find more informations
 
 ## Web usage
+![WWW screen sample](https://raw.githubusercontent.com/Saur0o0n/pidkiln/master/Documentation/images/PIDKiln-web-chart.png)
+* Main view - basic parameters of the running program
+* Manager programs - add, delete, show, edit programs
+* Preferences - empty for now
+* About - about screen
+* Debug ESP - all physical informations of the ESP32 board, chip, memory, SPIFFS etc
+* Flash firmware - empty for now
+
 
 Resources:
 - https://randomnerdtutorials.com/esp32-pinout-reference-gpios/ - general ESP 32 description with details
