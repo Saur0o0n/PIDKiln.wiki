@@ -5,9 +5,9 @@ Currently most of the "documentation" is the README.md file.
 ## LCD usage
 LCD menu has few main screens:![LCD menu sample](https://raw.githubusercontent.com/Saur0o0n/pidkiln/master/Documentation/images/LCD_sample01.jpg)
 * main screen view - where you can see running program, it's parameters and progress
-  * screen 1 - basic informations on program and current status + program start
-  * screen 2
-  * screen 3
+  * screen 1 - basic informations on program status (Ready,Run,Paused,Stopped,Ended), temperature step target, current temperature, current time and ETA time.
+  * screen 2 - simple graph of the program and current progress
+  * screen 3 - action screen: start, stop, pause
 * menu screen - where you can select other screens
   * program list - you can browser all programs on your SPIFFS "/programs" directory
     * program description - program summary
