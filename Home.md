@@ -4,7 +4,7 @@ Currently most of the "documentation" is the README.md file.
 
 ## LCD usage
 LCD menu has few main screens:![LCD menu sample](https://raw.githubusercontent.com/Saur0o0n/pidkiln/master/Documentation/images/LCD_sample01.jpg)
-* menu screen - where you can select other screens
+* menu screen - where you can select other screens (you can always go here with long press >0,5s)
   * main screen view - where you can see running program, it's parameters and progress
     * screen 1 - basic informations on program status (Ready,Run,Paused,Stopped,Ended), temperature step target, current temperature, current time and ETA time.
     * screen 2 - simple graph of the program and current progress
