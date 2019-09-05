@@ -10,7 +10,7 @@ LCD menu has few main screens:![LCD menu sample](https://raw.githubusercontent.c
     * screen 2 - simple graph of the program and current progress
     * screen 3 - action screen: start, stop, pause
   * program list - you can browser all programs on your SPIFFS "/programs" directory
-    * program description - program summary
+    * program description - program summary screen with name, short description, max. temperature and program time.
       * program show - all program steps
       * program load - load selected program to RUN memory - this is going to be your running program
       * program delete - removes program from disk
