@@ -1,0 +1,1 @@
+- when there is file upload error (file name too long, file too long etc.) - next upload (in the same session) will not start. Another one will be ok. This is something in webserver, when you brake client connection in not too clean way.
