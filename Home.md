@@ -19,9 +19,9 @@ LCD menu has few main screens:![LCD menu sample](https://raw.githubusercontent.c
 
 ## Web usage
 ![WWW screen sample](https://raw.githubusercontent.com/Saur0o0n/pidkiln/master/Documentation/images/PIDKiln-web-chart.png)
-* Main view - basic parameters of the running program
+* Main view - basic parameters of the running program, graphs etc
 * Manager programs - add, delete, show, edit programs
-* Preferences - empty for now
+* Preferences - screen where you can see and edit all PIDKiln preferences
 * About - about screen
 * Debug ESP - all physical informations of the ESP32 board, chip, memory, SPIFFS etc
 * Flash firmware - empty for now
