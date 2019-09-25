@@ -30,5 +30,6 @@ LCD menu has few main screens:![LCD menu sample](https://raw.githubusercontent.c
 Resources:
 - https://randomnerdtutorials.com/esp32-pinout-reference-gpios/ - general ESP 32 description with details
 - https://github.com/chartjs/Chart.js - charts used on WebServer
-- https://learn.openenergymonitor.org/electricity-monitoring/ct-sensors/interface-with-arduino - current sensor description
-
+- http://brettbeauregard.com/blog/2017/06/introducing-proportional-on-measurement/ - some explanations of Proportional on Measure vs on Error
+- https://learn.openenergymonitor.org/electricity-monitoring/ct-sensors/interface-with-arduino - current sensor 
+description (for power usage in future)
