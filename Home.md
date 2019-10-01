@@ -18,7 +18,9 @@ LCD menu has few main screens:![LCD menu sample](https://raw.githubusercontent.c
   * about - where to find more informations
 
 ## Web usage
-![WWW screen sample](https://raw.githubusercontent.com/Saur0o0n/pidkiln/master/Documentation/images/PIDKiln-web-chart.png)
+
+![WWW screen sample](https://raw.githubusercontent.com/Saur0o0n/pidkiln/master/Documentation/images/PIDKiln-web-chart.jpg)
+
 * Main view - basic parameters of the running program, graphs etc
 * Manager programs - add, delete, show, edit programs
 * Preferences - screen where you can see and edit all PIDKiln preferences
