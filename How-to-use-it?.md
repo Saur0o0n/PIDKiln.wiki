@@ -4,7 +4,7 @@ After assembling and testing your PIDKiln you can start to use it, in few quick 
 
 First you need to configure it. Easiest way is to provide your WiFi SID and password, and then configure it with WWW interface. Just edit your credentials in "data/etc/pidkiln.conf" before uploading SPIFFS to your ESP board (you can reupload it on any time - but always all SPIFFS data are overwritten).
 
-Everything else is "ready to go", but it is advice to familiar yourself with all other parameters and set MIN/MAX temperature for safety and perhaps tune PID values.
+Everything else is "ready to go", but it is advised to familiar yourself with all other parameters and set MIN/MAX temperature for safety and perhaps tune PID values.
 
 # Prepare programs
 
