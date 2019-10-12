@@ -2,7 +2,7 @@ After assembling and testing your PIDKiln you can start to use it, in few quick 
 
 # Configure PIDKiln
 
-First you need to configure it. Easiest way is to provide your WiFi SID and password, and then configure it with WWW interface. Just edit your credentials in "data/etc/pidkiln.conf" before uploading SPIFFS to your ESP board (you can reupload it on any time - but always all SPIFFS data are overwritten).
+First you need to configure it. Easiest way is to provide your WiFi SSID (name) and password, and then configure it with WWW interface. Just edit your credentials in "data/etc/pidkiln.conf" before uploading SPIFFS to your ESP board (you can reupload it on any time - but always all SPIFFS data are overwritten).
 
 If you won't edit those settings (provide SSID and password) PIDKiln will start by default in AP mode - that is, it will create WiFi network called "PIDKiln_AP" with password "hotashell". You can connect to it, and update preferences.
 
