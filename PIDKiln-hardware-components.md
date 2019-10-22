@@ -41,7 +41,10 @@ All SSR relays can get quite hot when used, so think on providing proper heat di
 ### More heaters
 
 If you have more heaters you can control them in few ways:
-* connect all heaters to single SSR relay - just make sure sum of it's power does not exceed SSR safety margin
-* connect more SSR relays to ESP SSR pin (usually 19)
+* connect all heaters to single SSR relay - just make sure, sum of it's power does not exceed SSR safety margin
+* connect more SSR relays to ESP SSR pin (usually 19), but keep in mind safety margin of 12mA (a bit more should work, but may shorten your ESP32 board lifespan)
+* you can use additional pin (by default 22) for second SSR relay - both relays are turn on/off simultaneously
+* you can use small transistor (like 2N3904) and just limit it's gate current with resistor (330R / 330 Ohm should limit current to 10mA)
+* or you can use logic level converter module base on TXS0108E chip (this is just an example - you can use any other) to control up to 8 SSR relays. See [here](https://github.com/Saur0o0n/pidkiln/issues/1).
 
 ## EMR relay
