@@ -60,6 +60,7 @@ EM relay requires much more juice to operate, since it needs to magnetise its co
 # LCD and rotary encoder
 
 ## LCD
+
 This is kind of optional - you could always work only with Web interface - but in my opinion, you should always have it as a last resort in case of Web interface failure (it should not - but still there is this kind of possibility - read about "[known bugs](https://github.com/Saur0o0n/pidkiln/wiki/Known-problems-bugs)").
 
 You will need dot matrix LCD 128 pixels width and 64 pixel height. You can choose colour of your likening (they came in blue, green, white) and size (it's always 128x64 - but pixels size differs - some bigger are quite expensive).
@@ -82,5 +83,5 @@ U8G2_ST7920_128X64_F_HW_SPI u8g2(U8G2_R2, /* CS=*/ LCD_CS, /* reset=*/ LCD_RESET
 ## Rotary encoder
 
 This is simple encoder that can provide information of rotation direction and button press. With this, all LCD functions can be navigated. Nothing special here.
-[Rotary encoder](https://github.com/Saur0o0n/pidkiln/blob/master/Documentation/components/RotaryEncoder.jpg)
-This is exactly the one as I've used. You have to connect 3,3V (in place of 5V), GND and 2 pins to detect movement and one pin to detect button press.
+![Rotary encoder](https://github.com/Saur0o0n/pidkiln/blob/master/Documentation/components/RotaryEncoder.jpg)
+This is exactly the one as I've used. You have to connect 3,3V (in place of 5V), GND and 2 pins (S1, S2) to detect movement and one pin (Key) to detect button press.
