@@ -11,6 +11,6 @@
   * LCD interface
   * Web interface
   * [PIDKiln preferences](https://github.com/Saur0o0n/pidkiln/wiki/PIDKiln-preferences)
-  * Program structure
+  * [Program structure](https://github.com/Saur0o0n/pidkiln/wiki/Program-structure)
   * [Testing PIDKiln](https://github.com/Saur0o0n/pidkiln/wiki/Testing-your-PIDKiln)
 * [Known bugs](https://github.com/Saur0o0n/pidkiln/wiki/Known-problems-bugs)
