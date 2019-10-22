@@ -8,8 +8,8 @@
   * [Software installation](https://github.com/Saur0o0n/pidkiln/wiki/Software-Installation)
     * [OTA Installation](https://github.com/Saur0o0n/pidkiln/wiki/OTA-Installation)
 * Usage
-  * LCD interface
-  * Web interface
+  * [LCD interface](https://github.com/Saur0o0n/pidkiln/wiki/LCD-interface)
+  * [Web interface](https://github.com/Saur0o0n/pidkiln/wiki/Web-interface)
   * [PIDKiln preferences](https://github.com/Saur0o0n/pidkiln/wiki/PIDKiln-preferences)
   * [Program structure](https://github.com/Saur0o0n/pidkiln/wiki/Program-structure)
   * [Testing PIDKiln](https://github.com/Saur0o0n/pidkiln/wiki/Testing-your-PIDKiln)
