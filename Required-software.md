@@ -9,7 +9,7 @@ at this point you can install PIDKiln with OTA Installer, but you will be unable
 * Install [ESP32FS plugin](https://github.com/me-no-dev/arduino-esp32fs-plugin) (drop it to "/home/username/Arduino/tools")
 * Install required additional libraries (all can be installed from Arduino IDE Library Manager): [ESPAsyncWebServer](https://github.com/me-no-dev/ESPAsyncWebServer), [AsyncTCP](https://github.com/me-no-dev/AsyncTCP), [PID Library](https://github.com/br3ttb/Arduino-PID-Library/)
 * Install my [clone of Adafruit-MAX31855-library](https://github.com/Saur0o0n/Adafruit-MAX31855-library) - this version implements second HW SPI for ESP32
-* Update (there is no other way to do it) in file libraries/ESPAsyncWebServer/src/WebResponseImpl.h variable TEMPLATE_PLACEHOLDER to '~'.
+* Update (there is no other way to do it) in file "libraries/ESPAsyncWebServer/src/WebResponseImpl.h" variable TEMPLATE_PLACEHOLDER to '~'.
 * Clone/Download PIDKiln repository
 
 
