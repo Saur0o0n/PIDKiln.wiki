@@ -85,3 +85,15 @@ U8G2_ST7920_128X64_F_HW_SPI u8g2(U8G2_R2, /* CS=*/ LCD_CS, /* reset=*/ LCD_RESET
 This is simple encoder that can provide information of rotation direction and button press. With this, all LCD functions can be navigated. Nothing special here.
 ![Rotary encoder](https://github.com/Saur0o0n/pidkiln/blob/master/Documentation/components/RotaryEncoder.jpg)
 This is exactly the one as I've used. You have to connect 3,3V (in place of 5V), GND and 2 pins (S1, S2) to detect movement and one pin (Key) to detect button press.
+
+# Power meter
+
+This is late addon for PIDKiln, it not to much utilised yet. You can see power consumption on the chart and it's logged into CSV. I also wanted to use it as additional safety feature, but this is not implemented yet. Idea is to check if the power consumption is at expected level when heating element is working and if there is large enough deviation - assume error.
+
+To measure current flow in main circuit, I've used contact less meter based on measuring inducted current in the coil wrapped around the mains wire.
+![Current sensor](https://github.com/Saur0o0n/pidkiln/blob/master/Documentation/components/Current-sensor.jpg)
+
+For this you will need 30A (or less/more - depending on your setup) sensor, two 10k resistors and small 10uF capacitor. My sensor has build in burden resistor (that's why it "produces" +/- 1V), if your has output in mA (current), you will need to add proper resistor - read [here](https://learn.openenergymonitor.org/electricity-monitoring/ct-sensors/interface-with-arduino).
+
+
+
