@@ -31,7 +31,7 @@ Any of both time values can be 0 - but they still must be present.
 
 By default, program size is limited to 10KiB and 40 lines of actual steps. Both values can be changed in "PIDKiln.h" - they are just for sane reason.
 
-# Operate on program
+# Operating on programs
 
 When editing program you can place it directly in programs directory "data/programs", and upload to ESP32 with other SPIFFS data. You can also upload programs with WWW interface.
 
