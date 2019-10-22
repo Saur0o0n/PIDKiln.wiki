@@ -49,10 +49,38 @@ If you have more heaters you can control them in few ways:
 
 ## EMR relay
 
-As na extension, I've implemented second stage relay. There is small possibility of SSR failure in closed state - when it supply power to heaters all the time. For this scenario, I've installed additional, mechanical relay in front of the SSR. This relay is always on during program run, so it won't work/switch all the time. Since it mechanical, it only heats as much as coil inside of it - so not much comparing to SSR.
-This way we can always power off our devices - even if SSR will fail. So this is only and optional safety feature.
+As an extension, I've implemented second stage relay. There is small chance of SSR failure in closed state - when it supply power to heaters all the time. For this scenario, I've installed additional, mechanical relay in front of the SSR. This relay is always on during program run, so it won't work/switch all the time (what would kill it almost instantly). Since it mechanical, it only heats as much as the coil inside of it - so not much comparing to SSR.
+This way we can always power off our devices - even if SSR will fail. So this is an optional safety feature.
 
 ![EMR relay](https://github.com/Saur0o0n/pidkiln/blob/master/Documentation/components/SLA-05VDC-SL-C.jpg)
 
 I've used one as on the picture above. This relay should work with up to 30A of current (my heaters use 3,5kW on 230V - so around 15A).
 EM relay requires much more juice to operate, since it needs to magnetise its coil to switch - because of it, we should provide it with 5V and at least 185mA.
+
+# LCD and rotary encoder
+
+## LCD
+This is kind of optional - you could always work only with Web interface - but in my opinion, you should always have it as a last resort in case of Web interface failure (it should not - but still there is this kind of possibility - read about "[known bugs](https://github.com/Saur0o0n/pidkiln/wiki/Known-problems-bugs)").
+
+You will need dot matrix LCD 128 pixels width and 64 pixel height. You can choose colour of your likening (they came in blue, green, white) and size (it's always 128x64 - but pixels size differs - some bigger are quite expensive).
+![LCD 12864b](https://github.com/Saur0o0n/pidkiln/blob/master/Documentation/components/LCD_12864b.jpg)
+
+Mine is with ST7920 controller (exactly like on picture above), but you can use anything that is supported by [u8g2](https://github.com/olikraus/u8g2/wiki) library. Driver definition is in "PIDKiln_LCD.ino" file.
+```
+// Other variables
+//
+#define LCD_RESET 4   // RST on LCD
+#define LCD_CS 5      // RS on LCD
+#define LCD_CLOCK 18  // E on LCD
+#define LCD_DATA 23   // R/W on LCD
+
+// You can switch hardware of software SPI interface to LCD. HW can be up to x10 faster - but requires special pins (and has some errors for me on 5V).
+//U8G2_ST7920_128X64_F_SW_SPI u8g2(U8G2_R2, /* clock=*/ LCD_CLOCK, /* data=*/ LCD_DATA, /* CS=*/ LCD_CS, /* reset=*/ LCD_RESET);
+U8G2_ST7920_128X64_F_HW_SPI u8g2(U8G2_R2, /* CS=*/ LCD_CS, /* reset=*/ LCD_RESET);
+```
+
+## Rotary encoder
+
+This is simple encoder that can provide information of rotation direction and button press. With this, all LCD functions can be navigated. Nothing special here.
+[Rotary encoder](https://github.com/Saur0o0n/pidkiln/blob/master/Documentation/components/RotaryEncoder.jpg)
+This is exactly the one as I've used. You have to connect 3,3V (in place of 5V), GND and 2 pins to detect movement and one pin to detect button press.
