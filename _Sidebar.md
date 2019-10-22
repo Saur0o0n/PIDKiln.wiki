@@ -5,5 +5,6 @@
   * [Required software](https://github.com/Saur0o0n/pidkiln/wiki/Required-software)
 * Installation
   * Hardware assembly
-  * Software installation
-    * OTA Installation
+  * [Software installation](https://github.com/Saur0o0n/pidkiln/wiki/Software-Installation)
+    * [OTA Installation](https://github.com/Saur0o0n/pidkiln/wiki/OTA-Installation)
+
