@@ -48,3 +48,11 @@ If you have more heaters you can control them in few ways:
 * or you can use logic level converter module base on TXS0108E chip (this is just an example - you can use any other) to control up to 8 SSR relays. See [here](https://github.com/Saur0o0n/pidkiln/issues/1).
 
 ## EMR relay
+
+As na extension, I've implemented second stage relay. There is small possibility of SSR failure in closed state - when it supply power to heaters all the time. For this scenario, I've installed additional, mechanical relay in front of the SSR. This relay is always on during program run, so it won't work/switch all the time. Since it mechanical, it only heats as much as coil inside of it - so not much comparing to SSR.
+This way we can always power off our devices - even if SSR will fail. So this is only and optional safety feature.
+
+![EMR relay](https://github.com/Saur0o0n/pidkiln/blob/master/Documentation/components/SLA-05VDC-SL-C.jpg)
+
+I've used one as on the picture above. This relay should work with up to 30A of current (my heaters use 3,5kW on 230V - so around 15A).
+EM relay requires much more juice to operate, since it needs to magnetise its coil to switch - because of it, we should provide it with 5V and at least 185mA.
