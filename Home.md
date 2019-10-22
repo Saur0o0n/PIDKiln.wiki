@@ -1,4 +1,4 @@
-##Welcome to the PIDKiln documentation!
+## Welcome to the PIDKiln documentation!
 
 PIDKiln is my attempt to create versatile PID temperature controller. I needed something to control my custom ceramic kiln. On the very beginning it was Linux laptop with APC smart power strip (more like rack PDU) and cron jobs. Later, with new kiln, I've switched to dedicated PID PC410 controller. But it was lacking many features (I don't know if it was because it was know off, or because it was limited for BGA soldering only). Since then I've been using this PC410, but I kept in mind need for something nicer, until the time came to do it :)
 
