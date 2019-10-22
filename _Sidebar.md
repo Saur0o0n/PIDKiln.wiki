@@ -7,4 +7,10 @@
   * Hardware assembly
   * [Software installation](https://github.com/Saur0o0n/pidkiln/wiki/Software-Installation)
     * [OTA Installation](https://github.com/Saur0o0n/pidkiln/wiki/OTA-Installation)
-
+* Usage
+  * LCD interface
+  * Web interface
+  * PIDKiln preferences
+  * Program structure
+  * [Testing PIDKiln](https://github.com/Saur0o0n/pidkiln/wiki/Testing-your-PIDKiln)
+* [Known bugs](https://github.com/Saur0o0n/pidkiln/wiki/Known-problems-bugs)
