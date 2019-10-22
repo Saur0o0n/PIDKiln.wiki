@@ -1,10 +1,11 @@
-# Prepare programs
+# Preparing programs
 
 Preparing program is easy. This are simple text files with comments and program data.
-## Comments
-You can write as many comments line as you want to, they all must start with #. First comment line is treated as short, program description - so make it short and meaningful, so you will later know what you are going to run.
 
-You can also add comments after program inline.
+## Comments
+You can write as many comment lines as you want to, they all must start with '#' sign. First comment line is treated as short, program description - make it short and meaningful, so you will later know what you are going to run.
+
+You can also add comments after program line.
 
 `120:10:10 # This is inline comment`
 
@@ -28,10 +29,10 @@ Any of both time values can be 0 - but they still must be present.
 600:90:0 # But in program you can use only numbers and : sign. Max value for temperature is 1350C
 ```
 
-By default, program size is limited to 10KiB and 40 lines of actual steps. Both values can be changed in PIDKiln.h - they are just for sane reason.
+By default, program size is limited to 10KiB and 40 lines of actual steps. Both values can be changed in "PIDKiln.h" - they are just for sane reason.
 
 # Operate on program
 
-When editing program you can place it directly in programs directory "data/programs", and upload to ESP with other SPIFFS data. You can also upload programs with WWW interface.
+When editing program you can place it directly in programs directory "data/programs", and upload to ESP32 with other SPIFFS data. You can also upload programs with WWW interface.
 
-After program is uploaded to ESP disk, you can browse it, delete it or load. When you load program - it makes it separate from disk (changes on drive does not influence on what's already loaded) and you can run it.
+After program is uploaded to ESP disk, you can browse it, delete it or load. When you load program it became ready to run and is detached from disk data (changes on drive does not influence on what's already loaded).
