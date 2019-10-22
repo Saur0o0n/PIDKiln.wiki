@@ -10,7 +10,7 @@
 * Usage
   * LCD interface
   * Web interface
-  * PIDKiln preferences
+  * [PIDKiln preferences](https://github.com/Saur0o0n/pidkiln/wiki/PIDKiln-preferences)
   * Program structure
   * [Testing PIDKiln](https://github.com/Saur0o0n/pidkiln/wiki/Testing-your-PIDKiln)
 * [Known bugs](https://github.com/Saur0o0n/pidkiln/wiki/Known-problems-bugs)
