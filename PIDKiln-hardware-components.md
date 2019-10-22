@@ -17,11 +17,31 @@ I've decided to use this [chip](https://datasheets.maximintegrated.com/en/ds/MAX
 ![MAX31855 breakout board](https://github.com/Saur0o0n/pidkiln/blob/master/Documentation/components/MAX31855.jpg)
 
 There are many other shapes of this breakout board, they all work the same. If you want to use my 3d printable case, it's best if you buy this one.
-You will also need good quality thermocouple, th
+You will also need good quality thermocouple, that can work up to 1350C. Usually this are thermocouples in ceramic or stainless steel housing. Those that you can buy together with MAX31855 board are not good enough.
 
 ### Extension:
-Optionally to just measure temperature of kiln (or other component) inside, I wanted also to measure it's housing temperature. Both for protection (in case of insulation failure - it can crack, overheat etc) and for scientific reasons (I've build my own kiln and I want to know how good/bad insulation is).
+Optionally, to not only measure temperature inside kiln (or other heated comparment), I wanted also to measure it's housing temperature. Both for protection (in case of insulation failure - it can crack, overheat etc.) and for scientific reasons (I've build my own kiln and I want to know how good/bad insulation is).
 
-The second board is totally optional, but if you decide to use it - you will also need additional thermocouple. The one shipped with board will be enough (they are rated up to 350C).
+The second board is totally optional, but if you decide to use it - you will also need additional thermocouple. The one shipped with board will be enough (they are usually rated up to 350C).
 
+# Relays
 
+## SSR relays
+Basic relay for this project is DC controller SSR relay(s). This are electronic relays (opposite to mechanical/magnetic ones) that can switch much faster and without creating sparks or welding connectors with high current. They use (or at least should) optoisolated triac (for AC) or transistor (for DC) for this task.
+I've used this type Fotek SSR relay:
+![40DA SSR relay](https://github.com/Saur0o0n/pidkiln/blob/master/Documentation/components/SSR-40a.jpg)
+
+Markings means that it can be controlled with DC 3-32V, it can switch AC voltage in range of 24V to 380V and should withstand 40A of passing current.
+When you buy relay you should make sure, it can be driven with 3,3V and needs less then 12mA. In my case, specs says this relay uses MAX 12mA, but measured value was less then 8mA. This is important, since ESP32 board pins can provide safely up to 12mA (chip itself can provide much more, up to 50mA, but 12mA is safe value for all board components and board itself).
+
+Also if you buy relay from unknown source (you don't know if it's genuine) good practice is to buy SSR for twice the current you are planing to use - this is especially true for most of Chinese relays (Aliexpress, Bangood etc).
+
+All SSR relays can get quite hot when used, so think on providing proper heat dissipation - there are dedicated heat sinks for those relays.
+
+### More heaters
+
+If you have more heaters you can control them in few ways:
+* connect all heaters to single SSR relay - just make sure sum of it's power does not exceed SSR safety margin
+* connect more SSR relays to ESP SSR pin (usually 19)
+
+## EMR relay
