@@ -13,5 +13,5 @@ When you upload the script, ESP will download filesystem image and PIDKiln compi
 #define DEFAULT_AP "PIDKiln_AP"
 #define DEFAULT_PASS "hotashell"
 ```
-Binary files are not on Github, because ESP32 build in OTA does not allow to use HTTPS (hopefully only now) - and this is the only protocol Githup accepts.
+Binary files are not on Github, because ESP32 build-in OTA does not allow to use HTTPS (hopefully only for now) - and this is the only protocol Github accepts.
 
