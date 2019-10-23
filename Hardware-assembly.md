@@ -86,13 +86,13 @@ ESP   | Relay/Buzzer
 GND   | GND
 26    | +3,3V
 
-**Minimal configuration of PIDKiln**
+## Minimal configuration of PIDKiln
 
 This is minimal, but fully functional configuration that is able to control heating device. You can easily extend it later with additional components.
 
 ![PIDkiln minimal wiring](https://raw.githubusercontent.com/Saur0o0n/pidkiln/master/Documentation/PIDKiln_Wiring-min.png)
 
-**Standard configuration of PIDKiln**
+## Standard configuration of PIDKiln
 
 Full configuration with all possible bells and whistles.
 
@@ -100,5 +100,6 @@ Full configuration with all possible bells and whistles.
 
 ## Power consideration
 
-Preferably you should power your PIDKiln device with regulated 5V. This way you can power ESP32 board through VIN (do not use VIN and USB at once!) pin and use 5V to directly power EMR relay (around 185mA) and LCD backlight (depends of brightness).
+Preferably you should power your PIDKiln device with regulated +5V power supply. This way you can power ESP32 board through VIN (do not use VIN and USB at once!) pin and use 5V to directly power EMR relay (around 185mA) and LCD backlight (current depends of brightness).
+
 You could power board with just USB, but 5V output from my board (ESP32-Wrover TTGO with microsd) is too weak to handle EMR and LCD and most of other boards even do not have 5V out. You could also use VIN as 5V vout (this pin should be connected directly to USB 5V output) - but then you are limited by USB output and how much board traces can handle.
