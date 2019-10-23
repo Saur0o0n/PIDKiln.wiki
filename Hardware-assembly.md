@@ -88,9 +88,13 @@ GND   | GND
 
 **Minimal configuration of PIDKiln**
 
+This is minimal, but fully functional configuration that is able to control heating device. You can easily extend it later with additional components.
+
 ![PIDkiln minimal wiring](https://raw.githubusercontent.com/Saur0o0n/pidkiln/master/Documentation/PIDKiln_Wiring-min.png)
 
 **Standard configuration of PIDKiln**
+
+Full configuration with all possible bells and whistles.
 
 ![PIDkiln wiring](https://raw.githubusercontent.com/Saur0o0n/pidkiln/master/Documentation/PIDKiln_Wiring.png)
 
