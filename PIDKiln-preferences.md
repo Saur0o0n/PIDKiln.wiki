@@ -1,7 +1,12 @@
-# Configure PIDKiln
+# PIDKiln configuration
 
-First you need to configure it. Easiest way is to provide your WiFi SSID (name) and password, and then configure it with WWW interface. Just edit your credentials in "data/etc/pidkiln.conf" before uploading SPIFFS to your ESP board (you can reupload it on any time - but always all SPIFFS data are overwritten).
+## First step
 
-If you won't edit those settings (provide SSID and password) PIDKiln will start by default in AP mode - that is, it will create WiFi network called "PIDKiln_AP" with password "hotashell". You can connect to it, and update preferences.
+On the very beginning of PIDKiln usage you need to configure it. Easiest way is to do it with Web interface. You can do it "out of the box", since PIDKiln will create WiFi AP after powering on. WiFi network will be called "PIDKiln_AP" with password "hotashell".
+Or you can edit config file in advance, and provide your local WiFi name and password - then PIDKiln will connect to it for easier connectivity.
 
-Everything else is "ready to go", but it is advised to familiar yourself with all other parameters and set MIN/MAX temperature for safety and perhaps tune PID values.
+Everything else is "ready to go", but it is advised to familiar yourself with all other parameters and set at least MIN/MAX temperature for safety and perhaps tune PID values.
+
+## Configuration file
+
+Configuration file is located in "data/etc/" directory that is whole transferred to SPIFFS filesystem during installation (step after compilation).
