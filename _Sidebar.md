@@ -1,6 +1,6 @@
 * [What is PIDKiln?](https://github.com/Saur0o0n/pidkiln/wiki)
   * [Main features](https://github.com/Saur0o0n/pidkiln/wiki/Main-features)
-* Components
+* [Components](https://github.com/Saur0o0n/pidkiln/wiki/Components)
   * [Hardware components](https://github.com/Saur0o0n/pidkiln/wiki/PIDKiln-hardware-components)
   * [Required software](https://github.com/Saur0o0n/pidkiln/wiki/Required-software)
 * Installation
