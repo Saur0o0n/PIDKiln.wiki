@@ -109,5 +109,9 @@ You could power board with just USB, but 5V output from my board (ESP32-Wrover T
 
 As an option, you can install additional power meter, to measure energy usage and to know if heating element(s) is actually working.
 
-If you have meter with voltage output, you are only require to have two additional resistors and capacitor. You need to connect first and third "pin" from micro jack.
+If you have meter with voltage output, you are only require to have two additional 10kOhm resistors and 10uF capacitor. You need to connect first and third "pin" from micro jack.
 
+![Power meter connectivity](https://github.com/Saur0o0n/pidkiln/blob/master/Documentation/images/PowerMeter.png)
+
+This additional hardware is required to change output voltage from meter. Since it's AC voltage -1V to +1V and ESP32 can only measure 0V to +3,3V we need to "shift" it up. So we create simple voltage divider with resistors and we should have 3,3V/2 = 1,65V in the middle of it. When combined with power meter voltage we should have 0,65V to 2,65V voltage range to measure. This is something that ESP32 can handle.
+Capacitor is only to provide some kind of hysteresis.
