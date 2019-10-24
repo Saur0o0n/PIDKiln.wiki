@@ -1,6 +1,7 @@
 As you could see in [hardware description and BOM](https://github.com/Saur0o0n/pidkiln/wiki/Components), you are free to choose what components are you going to install and use. There are some recommended configurations - but this are just more guidances then the rules.
 
-I would recommend to build your PIDKiln first on proof board, and then transfer it to some other kind of permanent solution.
+I would recommend to build your PIDKiln first on breadboard, and then transfer it to some other kind of permanent solution.
+![PIDKiln of breadboard](https://github.com/Saur0o0n/pidkiln/blob/master/Documentation/images/PIDKiln_on_Breadboard.jpg)
 
 ## GPIO/PINs connection
 
