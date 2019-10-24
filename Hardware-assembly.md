@@ -98,8 +98,15 @@ Full configuration with all possible bells and whistles.
 
 ![PIDkiln wiring](https://raw.githubusercontent.com/Saur0o0n/pidkiln/master/Documentation/PIDKiln_Wiring.png)
 
-## Power consideration
+## Power supply consideration
 
 Preferably you should power your PIDKiln device with regulated +5V power supply. This way you can power ESP32 board through VIN (do not use VIN and USB at once!) pin and use 5V to directly power EMR relay (around 185mA) and LCD backlight (current depends of brightness).
 
 You could power board with just USB, but 5V output from my board (ESP32-Wrover TTGO with microsd) is too weak to handle EMR and LCD and most of other boards even do not have 5V out. You could also use VIN as 5V vout (this pin should be connected directly to USB 5V output) - but then you are limited by USB output and how much board traces can handle.
+
+## Power meter
+
+As an option, you can install additional power meter, to measure energy usage and to know if heating element(s) is actually working.
+
+If you have meter with voltage output, you are only require to have two additional resistors and capacitor. You need to connect first and third "pin" from micro jack.
+
