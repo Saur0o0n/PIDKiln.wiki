@@ -18,3 +18,20 @@ LCD menu has few main screens:![LCD menu sample](https://raw.githubusercontent.c
   * About - where to find more informations
   * Restart - restarts device
 
+## Main view - program screen
+
+Since there are many information on first program screen, I'll try to explain them all here. Idea was to have every important information visible on single screen.
+![Main view1](https://github.com/Saur0o0n/pidkiln/blob/master/Documentation/images/PIDKiln_LCD_MainView1.png)
+From the top and left:
+* First line is the program name
+* First field of the second line is current program status - it can be Ready, Running, Paused, Ended, Aborted. When in Running mode, you will see three animated dots
+* Second field is current time (this time is acquired from NTP servers if Internet is present, or from configuration file - if not).
+* Next two lines are program start date/time (month-day hours:minutes:seconds) and estimated program END time. ETA is calculated based on the program but will change during it's run - depending on conditions and configuration.
+
+On the bottom there are two lines with current temperature and program settings. This screen changes slightly depending on program status (Running or not). From the left:
+* Ct - Current temperature - this is temperature currently measured with your thermocouple
+* St - Set temperature - this is temperature currently designated by program progress
+* Amb - Ambient temperature - since all MAX chips have additional temperature sensor for thermocouple compensation, this is temperature of the MAX chip, so also the ambient temperature of your working area
+* Stp - Step - This is current program step number / total number of steps. There is also indication if this is _r_unning phase or _d_well phase
+* Ht - Heat percentage - this is value predicted by PID algorithm and indicated how long heating element should work in "PID_Window" size (default 5s). So if it's 20% - heating element will work 1s every 5th second.
+* Cse - Case temperature - if you have additional MAX and thermocouple, this is it's value. By design this should be temperature of the kiln housing.
