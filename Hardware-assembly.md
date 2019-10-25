@@ -99,12 +99,6 @@ Full configuration with all possible bells and whistles.
 
 ![PIDkiln wiring](https://raw.githubusercontent.com/Saur0o0n/pidkiln/master/Documentation/PIDKiln_Wiring.png)
 
-## Power supply consideration
-
-Preferably you should power your PIDKiln device with regulated +5V power supply. This way you can power ESP32 board through VIN (do not use VIN and USB at once!) pin and use 5V to directly power EMR relay (around 185mA) and LCD backlight (current depends of brightness).
-
-You could power board with just USB, but 5V output from my board (ESP32-Wrover TTGO with microsd) is too weak to handle EMR and LCD and most of other boards even do not have 5V out. You could also use VIN as 5V vout (this pin should be connected directly to USB 5V output) - but then you are limited by USB output and how much board traces can handle.
-
 ## Power meter
 
 As an option, you can install additional power meter, to measure energy usage and to know if heating element(s) is actually working.
@@ -115,3 +109,12 @@ If you have meter with voltage output, you are only require to have two addition
 
 This additional hardware is required to change output voltage from meter. Since it's AC voltage -1V to +1V and ESP32 can only measure 0V to +3,3V we need to "shift" it up. So we create simple voltage divider with resistors and we should have 3,3V/2 = 1,65V in the middle of it. When combined with power meter voltage we should have 0,65V to 2,65V voltage range to measure. This is something that ESP32 can handle.
 Capacitor is only to provide some kind of hysteresis.
+
+## Power supply
+
+Preferably you should power your PIDKiln device with regulated +5V power supply. This way you can power ESP32 board through VIN (do not use VIN and USB at once!) pin and use 5V to directly power EMR relay (around 185mA) and LCD backlight (current depends of brightness).
+
+You could power board with just USB, but 5V output from my board (ESP32-Wrover TTGO with microsd) is too weak to handle EMR and LCD and most of other boards even do not have 5V out. You could also use VIN as 5V vout (this pin should be connected directly to USB 5V output) - but then you are limited by USB output and how much board traces can handle.
+
+If you plan to do remote relay box (as I did) you have to take into account voltage drop on cable. Mine (cable) was 1,5m long with 0,35mm2 wires - and 3,3V dropped on the end to 2,75V. Luckily my SSR relay is quite forgiving and despite it's rated 3-32V it will trigger "high" even with 2V (this was the limit I've tested). Still it's not wise to go with voltage so low for reliability reason.
+
