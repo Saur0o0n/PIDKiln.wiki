@@ -15,3 +15,5 @@ When you upload the script, ESP will download filesystem image and PIDKiln compi
 ```
 Binary files are not on Github, because ESP32 build-in OTA does not allow to use HTTPS (hopefully only for now) - and this is the only protocol Github accepts.
 
+This binary package is configured without power meter support, without additional MAX31855 to measure housing temperature and in debug mode (with verbose output to Serial console).
+
