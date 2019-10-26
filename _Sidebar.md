@@ -7,11 +7,12 @@
   * [Hardware assembly](https://github.com/Saur0o0n/pidkiln/wiki/Hardware-assembly)
   * [Software installation](https://github.com/Saur0o0n/pidkiln/wiki/Software-Installation)
     * [OTA Installation](https://github.com/Saur0o0n/pidkiln/wiki/OTA-Installation)
-* Usage
+* [Usage](https://github.com/Saur0o0n/pidkiln/wiki/Usage)
   * [LCD interface](https://github.com/Saur0o0n/pidkiln/wiki/LCD-interface)
   * [Web interface](https://github.com/Saur0o0n/pidkiln/wiki/Web-interface)
   * [PIDKiln preferences](https://github.com/Saur0o0n/pidkiln/wiki/PIDKiln-preferences)
   * [Program structure](https://github.com/Saur0o0n/pidkiln/wiki/Program-structure)
+  * [PID tuning](https://github.com/Saur0o0n/pidkiln/wiki/PID-tuning)
   * [Testing PIDKiln](https://github.com/Saur0o0n/pidkiln/wiki/Testing-your-PIDKiln)
 * [Known bugs](https://github.com/Saur0o0n/pidkiln/wiki/Known-problems-bugs)
 * [Other resources](https://github.com/Saur0o0n/pidkiln/wiki/Other-resources)
