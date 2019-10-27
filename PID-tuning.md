@@ -3,6 +3,8 @@ First you should know a bit about PID algorithm - there is plenty of papers and 
 
 Then you can prepare yourself a quick test environment, as [described here](https://github.com/Saur0o0n/pidkiln/wiki/Testing-your-PIDKiln) and start experiment. This is just an approximation of your target environment so don't expect to find proper values here and moved them to production.
 
+# Factors to consider
+
 I would recognize three types of variables here:
 
 ## Physical
@@ -17,5 +19,16 @@ Keep in mind that (usually) we control only the heating process, we don't have a
 
 You probably know how your heating should look like. And you know if you wants to reach desire temperature as fast as possible (and probably agree to large overshoot) or you want to never go above desire temperature. Are you able to tolerate temperature fluctuation, or this should go precisely as planned in program. This are really important vectors to consider when preparing PID values. 
 
+Large, temperature overshoot - may brake your work:
+![Temperature overshoot](https://github.com/Saur0o0n/pidkiln/blob/master/Documentation/pid/PIDKiln_pom_1_10%2C0.5%2C0.5.png)
 
+## PID behaviour
+
+Finally we have PID itself. It's easy to steer it, in the way where it simply won't work. Here is and example of poorly chosen parameters
+![Bad PID parameteres](https://github.com/Saur0o0n/pidkiln/blob/master/Documentation/pid/PIDKiln_pom_1_10%2C0%2C0.png)
+Red line (measured temperatures) does not raise as expected.
+
+# Examples
+
+Here a
 
