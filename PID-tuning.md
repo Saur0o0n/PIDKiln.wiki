@@ -38,8 +38,8 @@ Test naming convention is: **PoM or PoE _ divider _ Kp,Ki,Kd**
 
 ### Slow but precise
 
-This is an example of tuning where we don't wont to go above desire temperature. We can see that PID is unable to follow program, but if we would extend expected program time - it could be perfect fit. Notice, there is 10 times "divider" here.
-![Slow, but true](https://github.com/Saur0o0n/pidkiln/blob/master/Documentation/pid/PIDKiln_pom_10_20%2C0.2%2C0.1.png)
+This is an example of tuning where we don't wont to go above desire temperature. We can see that PID is unable to follow program, but if we would extend expected program time - it could be perfect fit. Notice, there is 10 times "divider" here and Kp=20 Ki=0,2 Kd=0,1.
+![Slow, but true](https://github.com/Saur0o0n/pidkiln/blob/master/Documentation/pid/PIDKiln_pom_10_20%2C0.2%2C0%2C1.png)
 
 ### Too slow
 
