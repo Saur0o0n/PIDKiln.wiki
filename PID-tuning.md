@@ -1,0 +1,21 @@
+PID tuning can be quite complicated. We have few PID factors to consider and our expectations to the process.
+First you should know a bit about PID algorithm - there is plenty of papers and YT videos on the topic. You could also read few short [documentation](http://brettbeauregard.com/blog/2017/06/introducing-proportional-on-measurement/) from the PID library author.
+
+Then you can prepare yourself a quick test environment, as [described here](https://github.com/Saur0o0n/pidkiln/wiki/Testing-your-PIDKiln) and start experiment. This is just an approximation of your target environment so don't expect to find proper values here and moved them to production.
+
+I would recognize three types of variables here:
+
+## Physical
+
+This are depending on your environment, and physical components, like how big your kiln is and how much time heat distribution inside take. This will make response PID value delayed in time, and the algorithm will "see" results of it's working also with delay making it prone to overshoot the temperature. So the closer the thermocouple is, to heating element, the faster response is going to be. But then, on the other hand, you are unable to control temperature in entire kiln and you have to consider longer dwell time to distribute heat evenly.
+
+Also there is a question of your heating element, does it produced heats proportional to time - and this is also almost never the case, or only in really narrow time windows.
+
+Keep in mind that (usually) we control only the heating process, we don't have any impact on cooling one. So if you prepare program, you need to do it with yours environment physical parameters in mind. So if you need to have cooling step in the program, you have to make it long enough to actually allow naturally to cool down of your kiln chamber, otherwise (if the next step is to heat up it again) it may never reach desire temperature.
+
+## Your demands
+
+You probably know how your heating should look like. And you know if you wants to reach desire temperature as fast as possible (and probably agree to large overshoot) or you want to never go above desire temperature. Are you able to tolerate temperature fluctuation, or this should go precisely as planned in program. This are really important vectors to consider when preparing PID values. 
+
+
+
