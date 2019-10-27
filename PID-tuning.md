@@ -28,7 +28,11 @@ Finally we have PID itself. It's easy to steer it, in the way where it simply wo
 ![Bad PID parameteres](https://github.com/Saur0o0n/pidkiln/blob/master/Documentation/pid/PIDKiln_pom_1_10%2C0%2C0.png)
 Red line (measured temperatures) does not raise as expected.
 
+In PID algorithm we have three values to steer it Kp, Ki, Kd (and that's why it's PID). We can also change (for currently used PID library) to Proportional on Measurement (PoM) or Proportional on Error (PoE) behaviour. There is also build in PID Window divider (this was not my intention to steer PID itself with it - but it happens to help here also) value in PIDKiln.h - this will speeds up/inflate PID responsiveness a lot.
+
 # Examples
 
-Here a
+Here are few examples with comments and put all measurements together on a single graph.
+
+![All tests in one place](https://github.com/Saur0o0n/pidkiln/blob/master/Documentation/pid/PID_Testing_Results.png)
 
