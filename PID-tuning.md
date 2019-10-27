@@ -34,5 +34,19 @@ In PID algorithm we have three values to steer it Kp, Ki, Kd (and that's why it'
 
 Here are few examples with comments and put all measurements together on a single graph.
 
+Test naming convention is: **PoM or PoE _ divider _ Kp,Ki,Kd**
+
+### Slow but precise
+
+This is an example of tuning where we don't wont to go above desire temperature. We can see that PID is unable to follow program, but if we would extend expected program time - it could be perfect fit. Notice, there is 10 times "divider" here.
+![Slow, but true](https://github.com/Saur0o0n/pidkiln/blob/master/Documentation/pid/PIDKiln_pom_10_20%2C0.2%2C0.1.png)
+
+### Too slow
+
+This is the test with the same parameters as above (20;0,2;0,1) but without divider value. You can see here, that PID is to slow to reach desire temperature. Just when it could reach 45C, program started to lower temperature down and test environment never reached it.
+![Too slow](https://github.com/Saur0o0n/pidkiln/blob/master/Documentation/pid/PIDKiln_pom_1_20%2C0.2%2C0.1.png)
+
+### All test together
+
 ![All tests in one place](https://github.com/Saur0o0n/pidkiln/blob/master/Documentation/pid/PID_Testing_Results.png)
 
