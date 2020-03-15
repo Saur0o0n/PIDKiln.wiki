@@ -19,6 +19,8 @@ I've decided to use this [chip](https://datasheets.maximintegrated.com/en/ds/MAX
 There are many other shapes of this breakout board, they all work the same. If you want to use my 3d printable case, it's best if you buy this one.
 You will also need good quality thermocouple, that can work up to 1350C. Usually this are thermocouples in ceramic or stainless steel housing. Those that you can buy together with MAX31855 board are not good enough.
 
+You need also 10+nF capacitor, to connect it in parallel with your thermocouple on the MAX31855 side. This should help to get rid of most of the noise from thermocouple.
+
 ### Extension:
 Optionally, to not only measure temperature inside kiln (or other heated comparment), I wanted also to measure it's housing temperature. Both for protection (in case of insulation failure - it can crack, overheat etc.) and for scientific reasons (I've build my own kiln and I want to know how good/bad insulation is).
 
