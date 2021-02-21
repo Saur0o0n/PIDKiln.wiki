@@ -11,7 +11,7 @@ I would recognize three types of variables here:
 
 This are depending on your environment, and physical components, like how big your kiln is and how long heat distribution inside takes. This will make response PID value delayed in time, and the algorithm will "see" results of it's working also with delay making it prone to overshoot the temperature. So the closer the thermocouple is, to heating element, the faster response is going to be. But then, on the other hand, you are unable to control temperature in entire kiln and you have to consider longer dwell time to distribute heat evenly.
 
-Also there is a question of your heating element, does it produced heats proportional to time - and this is also almost never the case, or only in really narrow time window.
+Also there is a question of your heating element, does it produce heat proportional to time (and this is also almost never the case) or only in really narrow time window.
 
 Keep in mind that (usually) we control only the heating process, we don't have any impact on cooling one. So if you prepare program, you need to do it with yours environment physical parameters in mind. So if you need to have cooling step in the program, you have to make it long enough to actually allow naturally to cool down of your kiln chamber, otherwise (if the next step is to heat it up again) it may never reach desire temperature.
 
