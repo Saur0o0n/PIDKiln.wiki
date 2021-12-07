@@ -1,6 +1,16 @@
 # ESP32 board
 
-This is essential component that is the base of whole controller. You will need ESP32-Wrover board. Some version (rare) of ESP32-Wroom with PSRAM will also work, but to make yours life easier and find Wrover.
+This is essential component, that is the base of whole controller. Until PIDKiln v1.2 you needed ESP32-Wrover board or ESP32-Wroom with PSRAM. Since then you can go with Wroom without PSRAM, but for ease of use, and perhaps future releases, Wrover is still recommended.
+To use Wroom board, you have to change part of the code in PIDkiln.ino file (comment Wrover part and uncoment Wroom):
+```
+// If you have Wrover with PSRAM
+#define MALLOC ps_malloc
+#define REALLOC ps_realloc
+
+// if you have Wroom without it
+//#define MALLOC malloc
+//#define REALLOC realloc
+```
 I've used two TTGO boards, first one - because I had it, second one - because it has external antenna connector - this can be beneficial, if you plan to put it in the metal case.
 ![ESP32-Wrover type1 board](https://github.com/Saur0o0n/pidkiln/blob/master/Documentation/components/TTGO-ESP32-WROVER-Board1.jpg)
 ![ESP32-Wrover type2 board](https://github.com/Saur0o0n/pidkiln/blob/master/Documentation/components/TTGO-ESP32-WROVER-Board2.jpg)
